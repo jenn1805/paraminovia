@@ -1,0 +1,145 @@
+body {
+  margin: 0;
+  background: #87CEFA;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* BOTÓN */
+#musicBtn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 20px;
+  background: #ff1493;
+  color: white;
+  cursor: pointer;
+  z-index: 10;
+}
+
+/* TEXTO */
+.text {
+  position: absolute;
+  width: 100%;
+  top: 35%;
+  text-align: center;
+  font-size: 55px;
+  font-weight: bold;
+  color: #ff1493;
+  opacity: 0;
+  transition: opacity 1.5s;
+}
+
+.show { opacity: 1; }
+
+/* FINAL */
+.final {
+  position: absolute;
+  width: 100%;
+  top: 45%;
+  text-align: center;
+  font-size: 60px;
+  font-weight: bold;
+  color: #ff1493;
+  opacity: 0;
+  text-shadow: 0 0 30px #ffc0cb;
+  transition: opacity 2s;
+}
+
+/* 🌷 TULIPÁN */
+.flower {
+  position: absolute;
+  width: 40px;
+  height: 150px;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  animation: grow 2s forwards;
+}
+
+@keyframes grow {
+  to { transform: scaleY(1); }
+}
+
+.stem {
+  width: 6px;
+  height: 110px;
+  background: green;
+  margin: auto;
+}
+
+/* FLOR ABRIÉNDOSE */
+.bud {
+  width: 40px;
+  height: 40px;
+  background: #ff69b4;
+  border-radius: 50% 50% 0 0;
+  margin: auto;
+  animation: bloom 2s ease forwards;
+}
+
+@keyframes bloom {
+  0% { transform: scaleY(0.5); }
+  100% { transform: scaleY(1); }
+}
+
+/* 🎀 MOÑO REAL */
+.bow {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+}
+
+.loop {
+  width: 40px;
+  height: 30px;
+  background: #ff1493;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.left { left: -30px; }
+.right { right: -30px; }
+
+.knot {
+  width: 20px;
+  height: 20px;
+  background: #ff69b4;
+  border-radius: 50%;
+  margin: auto;
+}
+
+/* 🌸 PÉTALOS REALISTAS */
+.fall {
+  position: absolute;
+  width: 14px;
+  height: 10px;
+  background: pink;
+  border-radius: 60% 60% 60% 60%;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-10vh) rotate(0); }
+  100% { transform: translateY(110vh) rotate(360deg); }
+}
+
+/* ✨ BRILLOS */
+.sparkle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0;
+  animation: sparkle 2s infinite;
+}
+
+@keyframes sparkle {
+  0% { opacity: 0; transform: scale(0.5); }
+  50% { opacity: 1; transform: scale(1.5); }
+  100% { opacity: 0; }
+}
